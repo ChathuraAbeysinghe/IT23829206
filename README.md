@@ -55,6 +55,11 @@ The header row can be auto-detected. If your sheet is unusual, you can set it ma
 
 Example command with explicit workbook columns:
 
+1. Install the required Python packages and Chromium browser runtime.
+2. Run the command below.
+3. If your Excel file is in a different location, change only the value after `--excel`.
+4. If your worksheet name is different, add `--sheet "Your Sheet Name"`.
+
 ```powershell
 py test_automation.py --excel "D:\3Y 1S\ITPM\IT23829206\IT23829206.xlsx" --url "https://www.pixelssuite.com/chat-translator" --wait-ms 5000 --type-delay-ms 80 --slow-mo-ms 200 --save-every 1 --keep-open --input-col "Input" --actual-col "Actual output" --status-col "Status"
 ```
